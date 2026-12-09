@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" role="img" aria-label="MCD : CATEGORIE 0,n APPARTENIR 1,1 UTILISATEUR ; UTILISATEUR 1,n UTILISER 1,n ORDINATEUR ; UTILISATEUR 0,n SIGNALER 1,1 INCIDENT ; ORDINATEUR 0,n CONCERNER 1,1 INCIDENT ; INCIDENT 1,n CLASSER 0,n TYPE_INCIDENT ; UTILISATEUR 0,n PROPOSER 0,1 TYPE_INCIDENT (RG10, choix de la correction)">
+  <style>
+    svg{font-family:Consolas,"Cascadia Code",monospace;font-size:14px}
+    .ln line,.ln polyline{stroke:#5a6568;stroke-width:2;fill:none}
+    .en rect{fill:#ffffff;stroke:#0f6e6a;stroke-width:2}
+    .en rect.h{fill:#0f6e6a}
+    .en text{fill:#1b2224}
+    .en text.t{fill:#ffffff;font-weight:600;text-anchor:middle;letter-spacing:.04em}
+    .en text.id{text-decoration:underline;font-weight:600}
+    .as ellipse{fill:#f1e8fa;stroke:#8a4fc0;stroke-width:2}
+    .as text{fill:#8a4fc0;text-anchor:middle;font-size:13px;font-weight:600}
+    .card text{fill:#1b2224;font-weight:600;font-size:15px}
+  </style>
+  <rect width="980" height="500" fill="#ffffff"/>
+  <g class="ln">
+    <line x1="170" y1="90" x2="370" y2="90"/>
+    <line x1="560" y1="90" x2="780" y2="90"/>
+    <polyline points="465,160 510,270 615,370"/>
+    <polyline points="875,140 830,270 710,420"/>
+    <line x1="260" y1="420" x2="520" y2="420"/>
+    <polyline points="400,160 280,265 170,370"/>
+  </g>
+  <g class="card">
+    <text x="178" y="82">0,n</text><text x="362" y="82" text-anchor="end">1,1</text>
+    <text x="568" y="82">1,n</text><text x="772" y="82" text-anchor="end">1,n</text>
+    <text x="486" y="192">0,n</text><text x="606" y="352">1,1</text>
+    <text x="882" y="178">0,n</text><text x="752" y="394">1,1</text>
+    <text x="268" y="410">0,n</text><text x="512" y="410" text-anchor="end">1,n</text>
+    <text x="398" y="190" text-anchor="end">0,n</text><text x="184" y="356">0,1</text>
+  </g>
+  <g class="as">
+    <ellipse cx="270" cy="90" rx="58" ry="24"/><text x="270" y="94">APPARTENIR</text>
+    <ellipse cx="670" cy="90" rx="52" ry="24"/><text x="670" y="94">UTILISER</text>
+    <ellipse cx="510" cy="270" rx="56" ry="24"/><text x="510" y="274">SIGNALER</text>
+    <ellipse cx="830" cy="270" rx="62" ry="24"/><text x="830" y="274">CONCERNER</text>
+    <ellipse cx="410" cy="420" rx="50" ry="24"/><text x="410" y="424">CLASSER</text>
+    <ellipse cx="280" cy="265" rx="56" ry="24"/><text x="280" y="269">PROPOSER</text>
+  </g>
+  <g class="en">
+    <rect x="10" y="50" width="160" height="80" rx="6"/><rect class="h" x="10" y="50" width="160" height="28" rx="6"/>
+    <text class="t" x="90" y="69">CATEGORIE</text>
+    <text class="id" x="22" y="98">id_categorie</text><text x="22" y="118">libelle</text>
+
+    <rect x="370" y="20" width="190" height="140" rx="6"/><rect class="h" x="370" y="20" width="190" height="28" rx="6"/>
+    <text class="t" x="465" y="39">UTILISATEUR</text>
+    <text class="id" x="382" y="68">id_utilisateur</text><text x="382" y="88">nom</text><text x="382" y="108">prenom</text><text x="382" y="128">telephone</text><text x="382" y="148">email</text>
+
+    <rect x="780" y="40" width="190" height="100" rx="6"/><rect class="h" x="780" y="40" width="190" height="28" rx="6"/>
+    <text class="t" x="875" y="59">ORDINATEUR</text>
+    <text class="id" x="792" y="88">num_serie</text><text x="792" y="108">nom</text><text x="792" y="128">description</text>
+
+    <rect x="520" y="370" width="190" height="100" rx="6"/><rect class="h" x="520" y="370" width="190" height="28" rx="6"/>
+    <text class="t" x="615" y="389">INCIDENT</text>
+    <text class="id" x="532" y="418">id_incident</text><text x="532" y="438">date_incident</text><text x="532" y="458">description</text>
+
+    <rect x="40" y="370" width="220" height="120" rx="6"/><rect class="h" x="40" y="370" width="220" height="28" rx="6"/>
+    <text class="t" x="150" y="389">TYPE_INCIDENT</text>
+    <text class="id" x="52" y="418">id_type</text><text x="52" y="438">libelle</text><text x="52" y="458">repertorie</text><text x="52" y="478">date_proposition</text>
+  </g>
+</svg>
