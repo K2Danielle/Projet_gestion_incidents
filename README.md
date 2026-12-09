@@ -21,10 +21,10 @@ bdd/
 
 ## Charger la base du TD2
 
-Cloner le dépôt dans `C:\projet`, puis dans le client mysql :
+Cloner le dépôt dans `C:\projets`, puis dans le client mysql :
 
 ```sql
-SOURCE C:/projet/Projet_gestion_incidents/bdd/td2.sql;
+SOURCE C:/projets/Projet_gestion_incidents/bdd/td2.sql;
 ```
 
 Vérifier :
